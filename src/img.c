@@ -60,7 +60,7 @@ static xreal xroot(xreal x, int n) { return pow(x,1.0/n); }
 static int xlogb(xcomplex z) { return ilogb(xnorm(z)) / 2; }
 #define xbits(z) DBL_MANT_DIG
 #define xeta(z) DBL_EPSILON
-typedef enum { false = 0, true = 1 } bool;
+#include <stdbool.h>
 static void xscalbln (xcomplex *z, int e) {
   __real__(*z) = scalbln(__real__(*z), e);
   __imag__(*z) = scalbln(__imag__(*z), e);
