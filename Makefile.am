@@ -71,7 +71,7 @@ distclean-local:
 
 checkblocks:
 	grep '<#GAPDoc' PackageInfo.g gap/*d | awk -F'"' '{print $$2}' | sort > @@-blocks
-	grep '<#Include' doc/img.xml | awk -F'"' '{print $$2}' | sort > @@-in
+	grep '<#Include' doc/chapters.xml | awk -F'"' '{print $$2}' | sort > @@-in
 	comm -3 @@-blocks @@-in
 	@rm @@-blocks @@-in
 
