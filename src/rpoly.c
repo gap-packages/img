@@ -5,7 +5,7 @@
 // The sub-routines listed below are translations of the FORTRAN routines included in RPOLY.FOR,
 // posted off the NETLIB site as TOMS/493:
 //
-// http://www.netlib.org/toms/493
+// https://www.netlib.org/toms/493.gz
 //
 // TOMS/493 is based on the Jenkins-Traub algorithm.
 //
