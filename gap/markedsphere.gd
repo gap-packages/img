@@ -133,7 +133,7 @@ DeclareAttribute("SphereMachine", IsP1Map);
 ##   This function computes a triangulation of the sphere, on the
 ##   post-critical set of <A>f</A>, and lifts it through the map <A>f</A>.
 ##   the action of the fundamental group of the punctured sphere is
-##   then read into an sphere machine <C>m</C>, which is returned.
+##   then read into a sphere machine <C>m</C>, which is returned.
 ##
 ##   <P/> This machine has a preset attribute <C>MarkedSphere(m)</C>.
 ##

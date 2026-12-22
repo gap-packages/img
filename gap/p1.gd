@@ -153,7 +153,7 @@ DeclareOperation("MatchP1Points",[IsP1PointList,IsP1PointCollColl,IsFloat]);
 DeclareOperation("MatchP1Points",[IsP1PointList,IsP1PointCollColl]);
 ## <ManSection>
 ##   <Oper Name="MatchP1Points" Arg="p1pointsA, p1pointsB [,separation]"/>
-##   <Returns>A list of giving closest point in <A>p1pointsB</A> to points in <A>p1pointsA</A>, or <K>fail</K>.</Returns>
+##   <Returns>A list giving closest points in <A>p1pointsB</A> to points in <A>p1pointsA</A>, or <K>fail</K>.</Returns>
 ##   <Description>
 ##     Finds for each point <A>p1pointsA[i]</A> the closest point <A>p1pointB[p[i]]</A>.
 ##     If the next-closest is at least <A>separation</A> further away for all <C>i</C>,

@@ -21,7 +21,7 @@ DeclareGlobalFunction("Mandel");
 ##     The program is searched for along the standard PATH; alternatively,
 ##     its location can be set in the string variable EXEC@FR.mandel.
 ##
-##     <P/> When called with no arguments, this command returns starts
+##     <P/> When called with no arguments, this command starts
 ##     <File>mandel</File> in its default mode. With a rational map as argument, it
 ##     starts <File>mandel</File> pointing at that rational map.
 ##

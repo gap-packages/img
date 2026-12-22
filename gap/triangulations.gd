@@ -73,7 +73,7 @@ DeclareOperation("Draw", [IsSphereTriangulation]);
 ##     <P/> This triangulation is a collection of vertices, edges and faces.
 ##     These are new GAP objects. The attributes for vertices are: <List>
 ##     <Mark><C>Neighbour</C></Mark> <Item>any edge starting at the vertex</Item>
-##     <Mark><C>Neighbours</C></Mark> <Item>a list of neighbours, in counterclockwise order (an optional adugument lets one specify the starting edge)</Item>
+##     <Mark><C>Neighbours</C></Mark> <Item>a list of neighbours, in counterclockwise order (an optional argument lets one specify the starting edge)</Item>
 ##     <Mark><C>Valency</C></Mark> <Item>the number of neighbours</Item>
 ##     <Mark><C>Pos</C></Mark> <Item>The P1 point where the vertex is located</Item>
 ##     <Mark><C>ClosestVertex</C></Mark> <Item>The vertex itself</Item>
