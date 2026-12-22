@@ -20,6 +20,7 @@ imgbib.xml.bib
 autom4te.cache
 .DS_Store
 doc/chap*
+!doc/chapters.xml
 doc/manual.*
 doc/*.aux
 doc/*.pnr
@@ -36,6 +37,7 @@ doc/*.toc
 doc/*.css
 doc/*.js
 doc/chooser.html
+doc/_*.xml
 .version
 .deps
 .libs

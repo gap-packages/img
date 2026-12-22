@@ -8,10 +8,6 @@ Subtitle := "Computations with iterated monodromy groups",
 Version := "0.3.3",
 Date := "19/09/2022",
 License := "GPL-2.0-or-later",
-## <#GAPDoc Label="Version">
-## <!ENTITY Version "0.3.3">
-## <!ENTITY Date "19/09/2022">
-## <#/GAPDoc>
 Persons := [
   rec(
     LastName      := "Bartholdi",
@@ -76,5 +72,12 @@ BannerString := Concatenation("Loading IMG ", String( ~.Version ), #CallFuncList
   " ...\n"),
 
 TestFile := "tst/testall.g",
-Keywords := ["iterated monodromy group"]
+Keywords := ["iterated monodromy group"],
+
+AutoDoc := rec(
+    entities := rec(
+        Version := ~.Version,
+        Date := ~.Date,
+    ),
+),
 ));
