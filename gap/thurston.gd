@@ -70,7 +70,7 @@ DeclareOperation("P1MapBySphereMachine", [IsSphereMachine]);
 ##   <Oper Name="P1MapBySphereMachine" Arg="m"/>
 ##   <Returns>Either a map or an obstruction.</Returns>
 ##   <Description>
-##     This command returs either the map computed by
+##     This command returns either the map computed by
 ##     <Ref Oper="ThurstonAlgorithm"/> or a Thurston obstruction.
 ##
 ##   <P/> It runs a modification of Hubbard and Schleicher's
@@ -102,7 +102,7 @@ DeclareOperation("ThurstonMatrix", [IsSphereMachine,IsMulticurve]);
 ##   <Description>
 ##     This command computes the iterated preimages of the multicurve
 ##     <A>multicurve</A> till it obtains a backwards-invariant multicurve
-##     or some preimages intersect. In the latter case, <K>fail</K> returned,
+##     or some preimages intersect. In the latter case, <K>fail</K> is returned,
 ##     while in the former case the Thurston matrix of the multicurve is
 ##     returned.
 ## <Example><![CDATA[

@@ -22,7 +22,7 @@ License along with this program, in the file COPYING.  If not, see
 This chapter assumes that you have no familiarity with iterated
 monodromy groups. If you do, and wish to see their usage within &GAP;
 through a sample session, please skip to Section <Ref
-Label="imgintro"/>.  For a more thourough introduction on self-similar
+Label="imgintro"/>.  For a more thorough introduction on self-similar
 groups and iterated monodromy groups, see <Cite Key="MR2091700"/> or
 <Cite Key="MR2162164"/>.
 
@@ -75,7 +75,7 @@ of the <Package>IMG</Package> package. It assumes you have some
 familiarity with the theory of groups defined by automata, and of
 holomorphic dynamical systems; if not, a brief mathematical
 introduction may be found in Section <Ref Label="mathintro"/>. We show
-here and comment a typical use of the package.
+here and comment on a typical use of the package.
 
 <P/> The package is installed by unpacking the archive in the
 <File>pkg/</File> directory of your &GAP; installation. It can also be
@@ -202,7 +202,7 @@ parametrization <M>\gamma([0,1])</M> for a Möbius transformation
 <Section><Heading>Marked spheres</Heading>
 
 Marked spheres should be thought of as punctured complex spheres, with
-a explicit identification of a sphere group with their fundamental
+an explicit identification of a sphere group with their fundamental
 group. They model points in Teichmüller space.
 
 <P/> Marked spheres are given by a triangulation and a sphere group
@@ -285,10 +285,10 @@ that <M>f</M> must map these lifted-feet to the down-feet.
 
 <Section><Heading>The spider algorithm</Heading>
 
-<Package>IMG</Package> implements an algorith, extending the
+<Package>IMG</Package> implements an algorithm, extending the
 Thurston-Hubbard-Schleicher "spider algorithm" <Cite Key="MR1315537"/>
 that constructs a rational map from an IMG recursion. This
-implementation does not give rigourous results, but relies of
+implementation does not give rigorous results, but relies on
 floating-point approximation. In particular, various floating-point
 parameters control the proper functioning of the algorithm. They are
 stored in a record, <C>IMG@</C>. Their meaning and default values
@@ -306,7 +306,7 @@ are:<List>
   acceptable precision on the coefficients of the rational function.</Item>
 </List>
 
-For Thurston's algorithm, one starts by an arbitrary marked sphere (I
+For Thurston's algorithm, one starts with an arbitrary marked sphere (I
 chose its feet on the real axis, at equal small angles); computes a
 rational map using <Ref Oper="BranchedCoveringByMonodromy"/>, computes
 its sphere machine using <Ref
@@ -339,7 +339,7 @@ obstructions when it's "clear" there are none.
 
 <P/> The distance between two marked spheres (marked by the same
 group) is computed as follows: if their feet are close in the sense
-that the sum of the spherical distances between them is less that
+that the sum of the spherical distances between them is less than
 <C>@IMG.fast</C>, then wiggle one of the spiders to make its feet
 match that of the other; and check that the identity map gives, by
 <Ref Oper="SphereMachineOfBranchedCovering"/>, the identity
@@ -349,7 +349,7 @@ entries in the biset, which gives large integer distances.
 
 <P/> The Thurston algorithm stops when an obstruction is found or when
 the marked sphere moved less than <C>@IMG.ratprec</C>. Inside the main
-iteration of the algorithm, if the spider moved less that
+iteration of the algorithm, if the spider moved less than
 <C>@IMG.fast</C>, then don't compute the branched covering by
 monodromy, and don't compute the bisets; but just adjust the branched
 covering and the vertex positions of the spheres, guessing which ones

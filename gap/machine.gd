@@ -147,7 +147,7 @@ InstallTrueMethod(IsLevelTransitive,IsKneadingMachine);
 ##     state occurs exactly once among the outputs.
 ##
 ##     <P/> Furthermore, this set of permutations is <E>treelike</E> if
-##     there exists an ordering of the states that their product in that
+##     there exists an ordering of the states such that their product in that
 ##     order <M>t</M> is an adding machine; i.e. such that <M>t</M>'s
 ##     activity is a full cycle, and the product of its states along that
 ##     cycle is conjugate to <M>t</M>. This element <M>t</M> represents the
@@ -765,14 +765,14 @@ DeclareGlobalFunction("DBRationalIMGGroup");
 ##     <P/> When called with no arguments, this command returns the database
 ##     contents in raw form.
 ##
-##     <P/> The argments can be a sequence; the first integer is the size
+##     <P/> The arguments can be a sequence; the first integer is the size
 ##     of the postcritical set, the second argument is an index for the
 ##     postcritical graph, and sometimes a third argument distinguishes
-##     between maps with same post-critical graph.
+##     between maps with the same post-critical graph.
 ##
 ##     <P/> If the argument is a rational map, the command returns the
 ##     IMG group of that map, assuming its canonical quadratic rational form
-##     form exists in the database.
+##     exists in the database.
 ## <Example><![CDATA[
 ## gap> DBRationalIMGGroup(z^2-1);
 ## IMG((z-1)^2)
@@ -879,8 +879,7 @@ DeclareGlobalFunction("ExternalAnglesRelation");
 ##   <Description>
 ##     This function returns the equivalence relation on <C>Rationals</C>
 ##     identifying all pairs of external angles that land at a
-##     common point of period up to <A>n</A> under angle multiplication by
-##     by <A>degree</A>.
+##     common point of period up to <A>n</A> under angle multiplication by <A>degree</A>.
 ## <Example><![CDATA[
 ## gap> ExternalAnglesRelation(2,3);
 ## <equivalence relation on Rationals >

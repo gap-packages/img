@@ -22,7 +22,7 @@ The package requires some compiled modules. For this, the commands
 the required binary files.
 
 To visualize complex maps and marked spheres, a web-based interface
-may be installed. Again in the package's main directly, issue
+may be installed. Again in the package's main directory, issue
 
     git clone https://github.com/laurentbartholdi/rsserver.git
 
