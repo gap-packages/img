@@ -720,7 +720,7 @@ static xreal xroot(xreal x, int n) { return powl(x,1.0l/n); }
 static int xlogb(xcomplex z) { return ilogbl(xnorm(z)) / 2; }
 #define xbits(z) DBL_MANT_DIG
 #define xeta(z) DBL_EPSILON
-typedef enum { false = 0, true = 1 } bool;
+#include <stdbool.h>
 static void xscalbln (xcomplex *z, int e) {
   __real__(*z) = scalblnl(__real__(*z), e);
   __imag__(*z) = scalblnl(__imag__(*z), e);
